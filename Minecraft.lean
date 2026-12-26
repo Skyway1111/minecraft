@@ -12,6 +12,7 @@ public import Minecraft.Decoration.Definition
 public import Minecraft.Decoration.Example_1_0
 public import Minecraft.Decoration.Naive
 public import Minecraft.Decoration.SeedSpace
+public import Minecraft.Decoration.SingleBit
 public import Minecraft.Decoration.Statements
 public import Minecraft.Reference
 public import Minecraft.Xoroshiro.CircuitSynth
